@@ -43,5 +43,7 @@ To run the Spring Boot application and access the H2 console, follow these steps
 1. Start the Spring Boot application.
 2. Access the H2 console at [http://localhost:8080/h2-console](http://localhost:8080/h2-console).
 3. Use the following JDBC URL: `jdbc:h2:mem:testdb`.
+4. User Name: sa
+5. Password: password
 
 The database schema is created based on the file **src/main/resources/schema.sql**.
