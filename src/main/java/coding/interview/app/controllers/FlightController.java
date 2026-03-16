@@ -24,14 +24,14 @@ public class FlightController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<Flight> getFlightById(@PathVariable Long id) {
+    public ResponseEntity<Flight> getFlightById(@PathVariable("id") Long id) {
         // TODO: this endpoint is not working as expected
         final Optional<Flight> flight = flightService.findById(id);
         return ResponseEntity.ok(flight.get());
     }
 
     @PutMapping("/{id}")
-    public ResponseEntity<Flight> updateFlight(@PathVariable Long id, @RequestBody UpdateFlightRequest request) {
+    public ResponseEntity<Flight> updateFlight(@PathVariable("id") Long id, @RequestBody UpdateFlightRequest request) {
         // TODO: this endpoint is not working as expected
         final Optional<Flight> flight = flightService.findById(id);
         final Flight updatedFlight = new Flight(flight.get().getId(), request.code(), request.origin(),
